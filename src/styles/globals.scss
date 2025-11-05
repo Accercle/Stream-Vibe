@@ -9,9 +9,22 @@ body {
 
   display: flex;
   flex-direction: column;
-  font-family: var(--font-family-base), sans-serif;
+  font-family: var(--font-family-base);
+  color: var(--color-gray-60);
+  background-color: var(--color-black-08);
+}
+
+main {
+  flex-grow: 1;
+}
+
+h1, .h1, 
+h2, .h2, 
+h3, .h3, 
+h4, .h4, 
+h5, .h5, 
+h6, .h6 {
   color: var(--color-white);
-  background-color: var(--color-black);
 }
 
 h1,
@@ -39,21 +52,21 @@ h4,
 .h4 {
   @include fluid-text(24, 18);
 
-  font-weight: 400;
+  font-weight: 600;
 }
 
 h5,
 .h5 {
   @include fluid-text(22, 18);
 
-  font-weight: 400;
+  font-weight: 500;
 }
 
 h6,
 .h6 {
   @include fluid-text(20, 16);
 
-  font-weight: 400;
+  font-weight: 600;
 }
 
 a,
@@ -70,7 +83,7 @@ a {
   color: inherit;
 
   @include hover {
-    color: var(--color-accent);
+    color: var(--color-red-45);
   }
 
   &[class] {
