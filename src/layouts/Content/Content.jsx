@@ -1,7 +1,14 @@
 import './Content.scss'
 
-export default (props) => {
+const Content = (props) => {
   const { children } = props
 
-  return <main className="content">{children}</main>
+  return (
+    <main className="content">
+      {children}
+    </main>
+  )
 }
+
+export default Content
+

@@ -1,9 +1,5 @@
-import './Footer.scss'
-
-export default () => {
-  return (
-    <footer className="footer">
-      <div className="footer__inner container">FOOTER</div>
-    </footer>
-  )
+const Footer = () => {
+  return <footer>Footer</footer>
 }
+
+export default Footer
