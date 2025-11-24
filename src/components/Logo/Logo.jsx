@@ -1,26 +1,31 @@
 import './Logo.scss'
-import clsx from 'clsx'
+import classNames from 'classnames'
 
-export default (props) => {
-  const { className, loading = 'lazy' } = props
+const Logo = (props) => {
+    const { 
+      className,
+      loading = 'lazy',
+    } = props
 
   const title = 'Home'
 
   return (
-    <a
-      className={clsx('logo', className)}
-      href="/"
+    <a 
+      href="/" 
+      className={classNames(className, 'logo')}
       title={title}
       aria-label={title}
     >
-      <img
+      <img 
+        src="/logo.svg" 
+        alt="" 
         className="logo__image"
-        src="/images/logo.svg"
-        alt=""
-        width={200}
-        height={68}
+        width={199}
+        height={60}
         loading={loading}
       />
     </a>
   )
 }
+
+export default Logo
